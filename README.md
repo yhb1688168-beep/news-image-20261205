@@ -1,6 +1,6 @@
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261205)
-[![GitHub repo](https://img.shields.io/badge/GitHub-yhb1688168--beep%2Fnews--image--20261205-black)](https://github.com/yhb1688168-beep/news-image-20261205)
-[![Built with Muse](https://img.shields.io/badge/Built%20with-Muse-purple)](https://muse.ai)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/yhb1688168-beep/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/yhb1688168-beep/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 # World News — Saturday, December 5, 2026
 
